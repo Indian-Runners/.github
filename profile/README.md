@@ -76,8 +76,9 @@ the first start — the package ships no certificate.
 ## Releases
 
 The stack is tagged on what it deploys: each release names the pinned image versions, the behaviour
-changes an operator has to know, and what did *not* move. The
-[release list](https://github.com/Indian-Runners/nyx/releases) is the deployment history.
+changes an operator has to know, and what did *not* move. NYX runs in production — the
+[release list](https://github.com/Indian-Runners/nyx/releases) is the deployment history, the only
+one that exists.
 
 ## Licence
 
