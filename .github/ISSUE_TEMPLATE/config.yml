@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Indian-Runners/.github/security/advisories/new
+    about: Private advisory, visible to the maintainers only. Never a public issue.
+  - name: Documentation
+    url: https://github.com/Indian-Runners/nyx/tree/master/docs
+    about: Architecture, API, operations, and what an instance adds to the template.
