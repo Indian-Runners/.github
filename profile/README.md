@@ -59,16 +59,34 @@ cp .env.example .env          # set PG_PASSWORD and AMQC_PASSWORD
 docker compose up -d
 ```
 
-Full prerequisites, host directories and the TLS key that are not in git are documented in
-the [main README](https://github.com/Indian-Runners/nyx#getting-started).
+Full prerequisites and the host directories are documented in the
+[main README](https://github.com/Indian-Runners/nyx#getting-started). The TLS pair is generated on
+the first start — the package ships no certificate.
 
-## Status
+## Documentation
 
-NYX is an actively developed, production-deployed platform. Each repository ships its own
-test suite and CI; badges at the top of each README reflect the current state of that
-component.
+| Start here | What it answers |
+| --- | --- |
+| [Architecture](https://github.com/Indian-Runners/nyx/blob/master/docs/architecture.md) | services, ports, routes, volumes, and the request flows |
+| [REST API](https://github.com/Indian-Runners/nyx/blob/master/docs/api.md) | endpoints, tokens, exports, error codes |
+| [Operations](https://github.com/Indian-Runners/nyx/blob/master/docs/operations.md) | health checks, upgrades, backups, how a release is tagged |
+| [What an instance adds](https://github.com/Indian-Runners/nyx/blob/master/docs/instance.md) | the services a real deployment runs on top of this template |
+| [Documentation index](https://github.com/Indian-Runners/nyx/blob/master/docs/README.md) | every page, and which one to read when |
 
-## Contributing
+## Releases
 
-Issues and pull requests are welcome on the repository concerned. For anything spanning
-several components, open the discussion on [nyx](https://github.com/Indian-Runners/nyx/issues).
+The stack is tagged on what it deploys: each release names the pinned image versions, the behaviour
+changes an operator has to know, and what did *not* move. The
+[release list](https://github.com/Indian-Runners/nyx/releases) is the deployment history.
+
+## Licence
+
+BSD 2-Clause. Self-host it, modify it, ship it inside your organization; the licence asks for the
+copyright notice and carries no warranty.
+
+## Contributing and reporting
+
+[CONTRIBUTING](https://github.com/Indian-Runners/.github/blob/main/CONTRIBUTING.md) has the review
+rule — a pull request, one approval, no force-push — and the commit convention the image
+workflows actually read. Security problems go through a **private advisory**, never a public
+issue: see [SECURITY](https://github.com/Indian-Runners/.github/blob/main/SECURITY.md).
