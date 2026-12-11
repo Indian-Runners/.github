@@ -91,3 +91,11 @@ copyright notice and carries no warranty.
 rule — a pull request, one approval, no force-push — and the commit convention the image
 workflows actually read. Security problems go through a **private advisory**, never a public
 issue: see [SECURITY](https://github.com/Indian-Runners/.github/blob/main/SECURITY.md).
+
+## Also by the maintainers
+
+Not part of NYX and hosted outside this organization, but built by the same people:
+
+| Project | What it is | Licence |
+| --- | --- | --- |
+| [Deckhand](https://github.com/stranix79/deckhand) | Present a folder of HTML slides: the stage on your laptop, your phone as the remote, a public link for the audience. One Go binary, no account needed. Site: [deckhand.show](https://deckhand.show) | MIT for the CLI, BSL 1.1 for the hosted hub |
