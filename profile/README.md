@@ -36,7 +36,7 @@ of the same Elasticsearch and PostgreSQL stores — no extract, no second copy o
 
 ## What NYX connects to
 
-| | |
+| Family | What it ships |
 | --- | --- |
 | **Integrations** | REST API · ActiveMQ (OpenWire, STOMP, MQTT) · Apache Camel routes · Node-RED · Python lambda workers · file and spreadsheet upload · WebSocket push |
 | **Databases** | Elasticsearch 9 (documents and the platform's own metadata) · PostgreSQL 18 · Microsoft SQL Server · Redis (sessions) · generated reports and logs on disk |
