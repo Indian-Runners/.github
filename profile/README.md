@@ -44,7 +44,10 @@ of the same Elasticsearch and PostgreSQL stores — no extract, no second copy o
 | **Sign-in** | Password with optional SMS second factor · Active Directory / LDAP · GitHub · Microsoft Entra ID · Google · administrator impersonation |
 
 Each of them is wired in the stack today, with the routes, queues and environment variables it needs:
-[NYX in one page](https://github.com/Indian-Runners/nyx/blob/master/docs/product.md).
+[NYX in one page](https://github.com/Indian-Runners/nyx/blob/master/docs/product.md) — with
+screenshots of a production instance.
+
+![A Grafana dashboard embedded as a console screen](https://raw.githubusercontent.com/Indian-Runners/nyx/master/docs/images/product/grafana-monitoring.jpg)
 
 ## Components hosted here
 
