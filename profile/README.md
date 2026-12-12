@@ -34,6 +34,21 @@ together, so you work on functionality instead of plumbing.
 Kibana and Grafana dashboards, Jupyter notebooks and Vega specs are all first-class clients
 of the same Elasticsearch and PostgreSQL stores — no extract, no second copy of the data.
 
+## What NYX connects to
+
+| Family | What it ships |
+| --- | --- |
+| **Integrations** | REST API · ActiveMQ (OpenWire, STOMP, MQTT) · Apache Camel routes · Node-RED · Python lambda workers · file and spreadsheet upload · WebSocket push |
+| **Databases** | Elasticsearch 9 (documents and the platform's own metadata) · PostgreSQL 18 · Microsoft SQL Server · Redis (sessions) · generated reports and logs on disk |
+| **Dashboards and reports** | Kibana · Grafana · Vega / Vega-Lite · JupyterLab · JasperReports · Python and notebook report builders · CSV / XLSX / DOCX / PDF exports · scheduler with mail delivery |
+| **Sign-in** | Password with optional SMS second factor · Active Directory / LDAP · GitHub · Microsoft Entra ID · Google · administrator impersonation |
+
+Each of them is wired in the stack today, with the routes, queues and environment variables it needs:
+[NYX in one page](https://github.com/Indian-Runners/nyx/blob/master/docs/product.md) — with
+screenshots of a production instance.
+
+![A Grafana dashboard embedded as a console screen](https://raw.githubusercontent.com/Indian-Runners/nyx/master/docs/images/product/grafana-monitoring.jpg)
+
 ## Components hosted here
 
 | Repository | Role | Stack |
