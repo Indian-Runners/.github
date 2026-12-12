@@ -38,7 +38,7 @@ of the same Elasticsearch and PostgreSQL stores — no extract, no second copy o
 
 | | |
 | --- | --- |
-| **Integrations** | REST API · ActiveMQ (OpenWire, STOMP, MQTT) · Apache Camel routes · Node-RED · Python lambda workers · file and spreadsheet upload · WebSocket push · Kaoto route designer |
+| **Integrations** | REST API · ActiveMQ (OpenWire, STOMP, MQTT) · Apache Camel routes · Node-RED · Python lambda workers · file and spreadsheet upload · WebSocket push |
 | **Databases** | Elasticsearch 9 (documents and the platform's own metadata) · PostgreSQL 18 · Microsoft SQL Server · Redis (sessions) · generated reports and logs on disk |
 | **Dashboards and reports** | Kibana · Grafana · Vega / Vega-Lite · JupyterLab · JasperReports · Python and notebook report builders · CSV / XLSX / DOCX / PDF exports · scheduler with mail delivery |
 | **Sign-in** | Password with optional SMS second factor · Active Directory / LDAP · GitHub · Microsoft Entra ID · Google · administrator impersonation |
