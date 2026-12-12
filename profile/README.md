@@ -82,6 +82,7 @@ the first start — the package ships no certificate.
 
 | Start here | What it answers |
 | --- | --- |
+| [NYX in one page](https://github.com/Indian-Runners/nyx/blob/master/docs/product.md) | integrations, databases, dashboards and reports, sign-in — with screenshots of a production instance |
 | [Architecture](https://github.com/Indian-Runners/nyx/blob/master/docs/architecture.md) | services, ports, routes, volumes, and the request flows |
 | [REST API](https://github.com/Indian-Runners/nyx/blob/master/docs/api.md) | endpoints, tokens, exports, error codes |
 | [Operations](https://github.com/Indian-Runners/nyx/blob/master/docs/operations.md) | health checks, upgrades, backups, how a release is tagged |
