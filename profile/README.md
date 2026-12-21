@@ -60,6 +60,7 @@ screenshots of a production instance.
 | [nyx_ws_server](https://github.com/Indian-Runners/nyx_ws_server) | WebSocket server bridged to ActiveMQ, pushes live module status to the UI | Node.js |
 | [nyx_logs](https://github.com/Indian-Runners/nyx_logs) | Log and file browser of the console: directory listing, filtering, in-place file reading | Vue 3, TypeScript, Vite |
 | [nyx_jasper_creator](https://github.com/Indian-Runners/nyx_jasper_creator) | Scheduled PDF/XLS report generation driven by ActiveMQ messages, with a REST API for template upload | Java, JasperReports |
+| [nyx_ansible](https://github.com/Indian-Runners/nyx_ansible) | Automated installer and lifecycle manager for a NYX instance: host preparation, Docker Compose rendering, secrets, application seeding and verification | Ansible |
 
 The platform is not a monorepo: each component is released, tested and versioned on its own, and
 the stack pins the image tags. That is what lets one worker be replaced without rebuilding the
@@ -78,6 +79,11 @@ Full prerequisites and the host directories are documented in the
 [main README](https://github.com/Indian-Runners/nyx#getting-started). The TLS pair is generated on
 the first start — the package ships no certificate.
 
+To provision a fresh Ubuntu host and seed the platform automatically, use
+[nyx_ansible](https://github.com/Indian-Runners/nyx_ansible): one playbook installs Docker,
+renders the Compose stack, manages secrets, seeds the applications and verifies the result. Its
+README includes a copy-paste step-by-step AWS deployment guide.
+
 ## Documentation
 
 | Start here | What it answers |
@@ -88,6 +94,7 @@ the first start — the package ships no certificate.
 | [Operations](https://github.com/Indian-Runners/nyx/blob/master/docs/operations.md) | health checks, upgrades, backups, how a release is tagged |
 | [What an instance adds](https://github.com/Indian-Runners/nyx/blob/master/docs/instance.md) | the services a real deployment runs on top of this template |
 | [Documentation index](https://github.com/Indian-Runners/nyx/blob/master/docs/README.md) | every page, and which one to read when |
+| [Ansible deployment](https://github.com/Indian-Runners/nyx_ansible/blob/main/docs/aws-deployment.md) | step-by-step commands to install a NYX instance on AWS with Ansible |
 
 ## Releases
 
